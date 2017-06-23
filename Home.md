@@ -5,4 +5,4 @@ IOS History Back: Safari's Back/Forward cache issue
         if (event.originalEvent.persisted) {
             window.location.reload()
         }
-    });
+});
